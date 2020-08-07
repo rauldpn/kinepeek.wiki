@@ -22,6 +22,12 @@ Las pruebas unitarias se desarrollaron mediante **JUnit** y hay varias formas de
 
 Cada IDE en particular tiene su forma de ejecutar de forma manual las pruebas en JUnit. En caso de Eclipse simplemente debe pulsarse el segundo botón del ratón sobre la especificación del método de la prueba y seleccionar _Run As / JUnit Test_. De este modo se ejecutará el procedimiento y por consola podremos ver los resultados.
 
-Otra opción manual, pero más automatizada para lanzar las pruebas, es mediante alguna herramienta de terceros como pude ser Travis-CI
+Otra opción manual, pero más automatizada para lanzar las pruebas, es mediante alguna herramienta de terceros como pude ser Travis-CI. El proyecto ya cuenta con el archivo **travis.yml** que lo permite conectarse a esta herramienta y desde la cual se podrán lanzar _builds_ de nuestro proyecto, con pruebas incluidas, las veces que queramos
 
 ## ¿Cómo implementar la solución en producción?
+
+La aplicación web no fue desarrollada pensando en su implementación en algún servidor de Hosting o  servicios en la nube como Heroku. En cualquier caso, para usar este tipo de servicios solo es necesario generar el **war** y subirlo a algún servicio como Heroku o cualquier servidor que cuente con algún servidor de aplicaciones tipo Tomcat, Payara...
+
+En el caso en concreto que nos ocupa la instalación se realizará de forma local, en una computadora (no necesariamente un servidor) en el cual previamente esté instalada la base de datos MySQL y el servidor de aplicaciones Apache Tomcat (ver la entrada [Requerimientos](http://github.com/rauldpn/kinepeek/wiki/Requerimientos) para más detalles).
+
+Una vez cumplidos todos los requerimientos previos se deberá realizar el _deploy_ del war sobre Tomcat y desde ahí acceder a la aplicación desde un navegador web atacando a _localhost_ y al puerto que hayamos definido para al aplicación al momento de su despliegue.
