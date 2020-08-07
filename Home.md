@@ -8,3 +8,4 @@ Aquí se puede ver el índice de secciones
 - [Instalación](http://github.com/rauldpn/kinepeek/wiki/Instalación)
 - [Configuración](http://github.com/rauldpn/kinepeek/wiki/Configuración)
 - [Uso](https://github.com/rauldpn/kinepeek/wiki/Uso)
+- [Contribución](https://github.com/rauldpn/kinepeek/wiki/Contribuci%C3%B3n)
